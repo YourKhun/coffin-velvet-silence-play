@@ -1,4 +1,87 @@
-﻿# Coffin: Velvet Silence — Web Build
+﻿# Coffin: Velvet Silence
 
-Static HTML5 build deployed via GitHub Pages.
-Source repository remains private.
+<p align="center">
+  <strong>2D Gothic Psychological Horror RPG</strong><br/>
+  <em>Suster Mira baru tiba di Biara St. Clara — tapi setiap lonceng pukul enam pagi membawa retakan baru pada ingatannya.</em>
+</p>
+
+<p align="center">
+  <a href="https://yourkhun.github.io/coffin-velvet-silence-play/">
+    <img src="https://img.shields.io/badge/%E2%96%B6%20MAIN%20SEKARANG%20DI%20BROWSER-Klik%20Langsung%20Main-8F2E32?style=for-the-badge" alt="Main Sekarang di Browser" />
+  </a>
+  <a href="https://github.com/YourKhun/coffin-velvet-silence-play/releases/latest">
+    <img src="https://img.shields.io/badge/DOWNLOAD%20WINDOWS%20(.ZIP)-Release%20Terbaru-C9A46B?style=for-the-badge" alt="Download Windows" />
+  </a>
+</p>
+
+---
+
+## Cara Main Langsung (1 Klik!)
+
+- **Browser (PC / Android / iOS — Tanpa Install):**  
+  Klik tombol **MAIN SEKARANG DI BROWSER** di atas atau buka:  
+  **https://yourkhun.github.io/coffin-velvet-silence-play/**
+- **Windows Desktop (Offline):**  
+  Buka [**Releases Terbaru**](https://github.com/YourKhun/coffin-velvet-silence-play/releases/latest) → unduh **`Coffin-Velvet-Silence-Windows.zip`** → ekstrak → jalankan **`CoffinVelvetSilence.exe`**.
+- **Bahasa:** Default **Bahasa Indonesia**, bisa diganti langsung ke **English** kapan saja di menu **Pengaturan (`Esc`) → Bahasa**.
+- **Audio:** Nyalakan suara / gunakan headphone untuk merasakan ambience per ruangan serta efek api dan air berbasis jarak.
+
+---
+
+## Tangkapan Layar (v3.0)
+
+| HUD Gothic & Action Pill | Pengaturan (5 Tab & Slider Audio) |
+| :---: | :---: |
+| ![HUD Gothic](screenshots/hud.png) | ![Pengaturan](screenshots/settings.png) |
+
+| Tas (Grid 3×3 Pixel-Art) | Jurnal Buku Kulit Antik |
+| :---: | :---: |
+| ![Tas 3x3](screenshots/bag.png) | ![Jurnal Buku](screenshots/journal.png) |
+
+| Ruangan Baru: Kamar Mandi |
+| :---: |
+| ![Kamar Mandi](screenshots/bathroom.png) |
+
+---
+
+## Kontrol
+
+| Aksi | Keyboard / Mouse | PlayStation | Xbox | Mobile (Android / iOS) |
+| :--- | :--- | :---: | :---: | :--- |
+| Bergerak | `WASD` / Panah | Analog Kiri / D-Pad | Analog Kiri / D-Pad | Analog Virtual Kiri |
+| Interaksi / Lanjut | `E` / `Enter` / `Space` / Klik | `✕` | `A` | Tombol `TAP` / Tap Dialog |
+| Jurnal Buku | `Tab` / `J` | `△` | `Y` | Tombol `Jurnal` |
+| Tas (Grid 3×3) | `I` | `□` | `X` | Tombol `[I] Tas` |
+| Pengaturan / Kembali | `Esc` | `○` | `B` | Tombol `Esc` |
+
+> *Catatan: Layout tombol (`Auto`, `PlayStation`, `Xbox`, `Mobile`, `Keyboard`) bisa diubah manual lewat **`Esc` → Controller**.*
+
+---
+
+## Daftar Update & Changelog
+
+### v3.0 — Gothic UI/UX Overhaul, Kamar Mandi, Audio Spasial & Dwibahasa (ID/EN)
+- **Ornate Gothic HUD baru:** Ikon lilin berkedip, kartu judul `Hari X · Ruangan`, progress bar kirmizi pada tracker tugas, 3 berlian progres (`◇ ◇ ◇` → `◆ ◆ ◆`), tombol cepat `[Tab] Jurnal` / `[I] Tas` / `[Esc]`, dan *action pill* filigree bawah dengan ikon item dinamis.
+- **Menu Pengaturan (`Esc`):** 5 tab (`Audio`, `Keyboard`, `Mouse`, `Controller`, `Bahasa`) dengan 4 slider volume real-time (`Master`, `Ambience Biara`, `Efek Suara`, `Dialog / Ketik`).
+- **Tas Grid 3×3 (`I`):** 9 slot item bergaya pixel-art dengan preview besar, deskripsi dinamis, tombol `Periksa` & `Gunakan`, serta dukungan halaman.
+- **Jurnal Buku Kulit Antik (`Tab`):** Buku terbuka lengkap dengan sudut kuningan, halaman perkamen, pita sutra merah darah, checklist harian, `Tujuan Sekarang`, sketsa tinta rosario, dan segel lilin merah.
+- **Ruangan Baru — Kamar Mandi:** Terhubung dari Asrama Suster dengan cermin berembun, wastafel batu yang menetes, bak mandi beriak, lemari obat, dan *lore* berbeda di Hari 4+.
+- **Audio Spasial & Ambience Per-Ruangan:** Suara api tungku/lilin dan aliran/tetesan air mengeras saat didekati dan mengecil saat menjauh. Ambience otomatis menyesuaikan ruangan (angin malam di luar & makam, gema kapel, derit kayu asrama, tetesan gema kamar mandi) + efek ketik dialog.
+- **Dukungan Bahasa Indonesia / English:** Switch bahasa instan di menu Pengaturan.
+
+### v2.0 — Slow-Burn Horror, Asrama Suster, Cutscene Emosional, Mobile & Gamepad
+- Dukungan penuh **Mobile Touch** (analog virtual + tombol `TAP`) dan controller **PlayStation** / **Xbox**.
+- **Asrama & 5 Kamar Suster** (`Emma`, `Claire`, `Rose`, `Sofia`, dan `Charlotte` yang berubah kosong di Hari 4+).
+- **Jadwal NPC dinamis** antar ruangan mengikuti hari & progres quest.
+- Progres **slow-burn Hari 2–6** (wajib selesaikan tugas, bicara ke semua suster, dan temukan petunjuk harian sebelum makan malam) + **5 cutscene emosional**.
+
+### v1.1 — Kedatangan Taksi, Halaman Eksterior & Perbaikan Playtest
+- Intro kedatangan naik taksi di depan gerbang besi biara (`ConventFront`), halaman belakang dengan sumur & `kunci_kuburan` (`ConventBackyard`), dan halaman makam terkunci dari luar (`Graveyard`).
+- Kalender dinding di Lorong Utama, kilau bintang pada item yang dapat diperiksa, dan animasi masuk/keluar pintu yang halus.
+
+### v1.0 — Cerita Inti Hari 1–7 & Epilog
+- Prolog sampai Hari 7, cutscene makan malam terakhir 4-beat, epilog rumah sakit, efek shader dithering retro, 3 tampilan dinamis `TitleScreen`, dan mekanik `SaveLock`.
+
+---
+
+*Repositori ini hanya menyimpan build Web & Windows rilis publik. Source code pengembangan bersifat privat.*
