@@ -38,9 +38,13 @@
 | :---: | :---: |
 | ![Tas 3x3](screenshots/bag.png) | ![Jurnal Buku](screenshots/journal.png) |
 
-| Ruangan Baru: Kamar Mandi |
-| :---: |
-| ![Kamar Mandi](screenshots/bathroom.png) |
+| Ruangan Baru: Kamar Mandi | Mode Mobile (Analog + TAP) |
+| :---: | :---: |
+| ![Kamar Mandi](screenshots/bathroom.png) | ![Mode Mobile](screenshots/mobile_hud.png) |
+
+| Jurnal Mobile (Tombol ✕ & Tap Luar) | Tas Mobile (Tombol ✕ & Tutup) |
+| :---: | :---: |
+| ![Jurnal Mobile](screenshots/mobile_journal.png) | ![Tas Mobile](screenshots/mobile_bag.png) |
 
 ---
 
@@ -59,6 +63,11 @@
 ---
 
 ## Daftar Update & Changelog
+
+### v3.1 — Perbaikan Mobile & UI/UX Ramah Layar Sentuh
+- **Fix bug Jurnal mobile tidak bisa ditutup:** Semua modal (**Jurnal Buku**, **Tas**, **Pengaturan**, **Buku Doa/Save**) kini bisa ditutup lewat tombol **`✕`** di pojok kanan atas, tombol tutup bawah yang ramah jempol, maupun **tap area gelap di luar panel**.
+- **HUD & Kontrol Sentuh lebih bersih:** Tombol kanan atas di HP otomatis menjadi `Jurnal` / `Tas` / `Menu` yang lebih besar tanpa tanda `[Tab]`/`[I]`/`Esc`. *Action pill* bawah juga bisa langsung di-tap!
+- **Analog Virtual & `TAP` lebih pintar:** Otomatis sembunyi saat Tas/Jurnal/Pengaturan terbuka, ukuran tombol `TAP` diperbesar (`62×62`) dan otomatis redup saat tidak ada objek di dekatmu.
 
 ### v3.0 — Gothic UI/UX Overhaul, Kamar Mandi, Audio Spasial & Dwibahasa (ID/EN)
 - **Ornate Gothic HUD baru:** Ikon lilin berkedip, kartu judul `Hari X · Ruangan`, progress bar kirmizi pada tracker tugas, 3 berlian progres (`◇ ◇ ◇` → `◆ ◆ ◆`), tombol cepat `[Tab] Jurnal` / `[I] Tas` / `[Esc]`, dan *action pill* filigree bawah dengan ikon item dinamis.
