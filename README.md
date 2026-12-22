@@ -1,4 +1,4 @@
-﻿# Coffin: Velvet Silence
+# Coffin: Velvet Silence
 
 <p align="center">
   <strong>2D Gothic Psychological Horror RPG</strong><br/>
@@ -63,6 +63,11 @@
 ---
 
 ## Daftar Update & Changelog
+
+### v3.2 — Cutscene CG Penuh, Cerita Hari 2–7, Audio Halus & Notifikasi Update
+- **Notifikasi Update (Web & In-Game):** Browser otomatis mendeteksi rilis baru lewat `version.json` dan menampilkan banner gothic dengan tombol **Muat Ulang** (manual) dan **Nanti** tanpa pernah memaksa reload atau menghapus progres. Di dalam game juga muncul label versi dan konfirmasi `Progres tersimpan aman` setelah pembaruan.
+- **6 Ilustrasi CG Penuh Nano Banana:** Cutscene prolog, gerbang kedatangan, perpisahan Charlotte (Hari 3), penghapusan Charlotte (Hari 4), retaknya buku save (Hari 5), dan Perjamuan Terakhir (Hari 7) dengan animasi sinematik.
+- **Perluasan Cerita Hari 2–7 & Penyempurnaan Audio/Visual:** Dialog suster dan makan malam lebih kaya, suara api/wastafel/sumur dibuat lembut, jendela Hari 5–7 & progres HUD diperbaiki, kalender liturgi gereja antik, jurnal buku scrollable, ikon UI vektor, serta autosave checkpoint (`Saving…` → `Game saved`).
 
 ### v3.1 — Perbaikan Mobile & UI/UX Ramah Layar Sentuh
 - **Fix bug Jurnal mobile tidak bisa ditutup:** Semua modal (**Jurnal Buku**, **Tas**, **Pengaturan**, **Buku Doa/Save**) kini bisa ditutup lewat tombol **`✕`** di pojok kanan atas, tombol tutup bawah yang ramah jempol, maupun **tap area gelap di luar panel**.
