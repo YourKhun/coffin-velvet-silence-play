@@ -64,6 +64,12 @@
 
 ## Daftar Update & Changelog
 
+### v3.3 — Dialog Gothic Retak Kaca, Animasi Portrait Halus & Ikon PlayStation Vektor
+- **Dialog Gothic Coffin baru:** Bingkai obsidian miring berborder ganda emas antik, nameplate merah anggur retak (`BICARA` / `NARASI`), sapuan darah & sulur duri hitam, retakan kaca *spiderweb* di kanan, serta pill aksi `[E] Lanjutkan` + emblem peti mati bersalib (bergeser dingin abu-slate pada Hari 5–7).
+- **Animasi Ekspresi Portrait Halus:** Shader `portrait_live.gdshader` bergaya Live2D dengan pernapasan dada organik, ayunan kerudung, kedipan mata mulus, gerak mulut bicara selaras teks, tetesan keringat dingin (`tense`), pucat membeku (`blank`), glitch kromatik (`distorted`), dan masking tepi bust tanpa kotak persegi.
+- **Ikon PlayStation Vektor:** Seluruh badge `X`, `△`, `□`, `○` digambar vektor berwarna asli di HUD, `PromptBadge`, `Pengaturan`, `Tas`, `Jurnal`, dan dialog (tanpa kode hex `25CB`/`2715`).
+- **Audio Luar & Kamar Mandi Dihaluskan + Fix Tab Keyboard:** `wind_exterior.wav`, `ambience_bathroom.wav`, dan `well_water.wav` bebas noise hujan/desis; tab `Keyboard` di `Pengaturan` rapi tanpa keluar panel.
+
 ### v3.2.2 — Fix Respawn 3 Buku / Quest Live-Update & Audio Api/Air Realistis
 - **Cegah respawn item & desync quest saat reload/update:** Semua item yang sudah diambil (termasuk 3 buku kosong & bahan sup Day 1) ditandai permanen dengan flag `picked_*` sehingga tidak muncul lagi setelah reload; progres quest tidak selesai prematur sebelum diserahkan ke panci/rak; dan save lama yang tidak konsisten otomatis diperbaiki (*self-heal*) saat dimuat.
 - **Simpan otomatis sebelum reload update:** Tombol **Muat Ulang** pada banner update Web otomatis memanggil flush save (`window.__coffinFlushSave`) dan menunggu `IDBFS` selesai menulis sebelum memuat ulang halaman.
