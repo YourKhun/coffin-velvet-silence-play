@@ -72,7 +72,18 @@
 				"cursor:pointer"
 			].join(";");
 			reloadBtn.addEventListener("click", function () {
-				window.location.reload();
+				reloadBtn.disabled = true;
+				reloadBtn.textContent = "Menyimpan…";
+				try {
+					if (typeof window.__coffinFlushSave === "function") {
+						window.__coffinFlushSave();
+					}
+				} catch (_err) {
+					// Tetap lanjut reload jika flush gagal.
+				}
+				window.setTimeout(function () {
+					window.location.reload();
+				}, 450);
 			});
 			bannerEl.appendChild(reloadBtn);
 
