@@ -64,6 +64,11 @@
 
 ## Daftar Update & Changelog
 
+### v3.3.1 — Perbaikan Pergerakan Mulut Portrait & Kalibrasi Kedipan Mata
+- **Fix bug mulut di dagu:** Posisi animasi mulut pada shader portrait (`portrait_live.gdshader`) kini dikalibrasi tepat per karakter (`mira`, `emma`, `claire`, `rose`, `sofia`, `charlotte`) tanpa noda/bayangan abu-abu di dagu.
+- **Animasi mulut & kedipan lebih rapi:** Bukaan mulut anime pixel-art bersih selaras suku kata (dan modulasi lembut untuk sprite bermulut terbuka Claire), wajah tetap kokoh saat bernapas, kelopak mata lebih rapat saat berkedip, serta poni kanan Rose tidak lagi ikut berkedip.
+- **Perataan tepi portrait:** Posisi bust karakter pada `DialogueBox` menempel rapi di tepi bawah layar.
+
 ### v3.3 — Dialog Gothic Retak Kaca, Animasi Portrait Halus & Ikon PlayStation Vektor
 - **Dialog Gothic Coffin baru:** Bingkai obsidian miring berborder ganda emas antik, nameplate merah anggur retak (`BICARA` / `NARASI`), sapuan darah & sulur duri hitam, retakan kaca *spiderweb* di kanan, serta pill aksi `[E] Lanjutkan` + emblem peti mati bersalib (bergeser dingin abu-slate pada Hari 5–7).
 - **Animasi Ekspresi Portrait Halus:** Shader `portrait_live.gdshader` bergaya Live2D dengan pernapasan dada organik, ayunan kerudung, kedipan mata mulus, gerak mulut bicara selaras teks, tetesan keringat dingin (`tense`), pucat membeku (`blank`), glitch kromatik (`distorted`), dan masking tepi bust tanpa kotak persegi.
