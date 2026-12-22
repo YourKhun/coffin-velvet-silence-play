@@ -100,7 +100,7 @@
 
 		var label = bannerEl.querySelector("#coffin-update-text");
 		if (label) {
-			label.textContent = "Pembaruan tersedia (v" + versionText + ") — Progres tersimpan aman.";
+			label.textContent = "Pembaruan tersedia (v" + versionText + ") — Progres tersimpan aman. Muat ulang lalu pilih Lanjutkan.";
 		}
 		bannerEl.setAttribute("data-build", buildId);
 		bannerEl.style.display = "flex";
